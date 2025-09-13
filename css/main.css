@@ -64,7 +64,7 @@ nav {
 
 /* Hero Section */
 .hero {
-  background: url("../images/hero-bg.jpg") no-repeat center center/cover;
+  background: url("https://images.unsplash.com/photo-1756965812897-3f4c2a6c242c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") no-repeat center center/cover;
   height: 90vh;
   display: flex;
   flex-direction: column;
